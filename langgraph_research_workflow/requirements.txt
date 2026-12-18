@@ -1,0 +1,2 @@
+langgraph>=0.2
+langchain-ollama>=0.2
